@@ -112,7 +112,7 @@ export default function Footer() {
                             {locale === 'ar' ? 'اشترك للحصول على رؤى التجارة العالمية وعروض الجملة الحصرية.' : 'Subscribe for global trade insights and exclusive wholesale deals.'}
                         </p>
                     </div>
-                    <form onSubmit={handleSubscribe} className="flex w-full max-w-lg bg-white/5 rounded-[16px] p-1.5 border border-white/10 focus-within:border-[#2EC4B6] focus-within:bg-white/10 transition-all shadow-2xl">
+                    <form onSubmit={handleSubscribe} className="flex w-full max-w-lg bg-white/5 rounded-[16px] p-1.5 border border-white/10 focus-within:border-[#C92F45] focus-within:bg-white/10 transition-all shadow-2xl">
                         <input 
                             type="email" 
                             required
@@ -127,7 +127,7 @@ export default function Footer() {
                                 "px-8 py-3 rounded-[12px] text-[14px] font-bold transition-all flex items-center gap-2 active:scale-95 shadow-xl",
                                 success 
                                     ? "bg-[#10B981] text-white" 
-                                    : "bg-[#2EC4B6] hover:brightness-110 text-white shadow-[#2EC4B6]/20"
+                                    : "bg-[#C92F45] hover:brightness-110 text-white shadow-[#C92F45]/20"
                             )}
                         >
                             {loading ? (
@@ -144,9 +144,9 @@ export default function Footer() {
                 <div className="grid grid-cols-1 md:grid-cols-5 gap-12 mb-16">
                     <div className="col-span-1 space-y-6">
                         <Link href="/" className="flex items-center gap-3">
-                            <img src="/icon.png" alt="Atlantis" className="w-9 h-9 object-contain rounded-xl" />
+                            <img src="/atlantis-logo.svg" alt="Atlantis" className="w-9 h-9 object-contain rounded-xl" />
                             <span className="text-[22px] font-black tracking-tighter uppercase">
-                                <span className="text-white">ATLAN</span><span className="text-[#2EC4B6]">TIS.</span>
+                                <span className="text-white">ATLAN</span><span className="text-[#C92F45]">TIS.</span>
                             </span>
                         </Link>
                         <p className="text-[13px] leading-relaxed max-w-xs opacity-70">
@@ -154,7 +154,7 @@ export default function Footer() {
                         </p>
                         <div className="flex gap-4">
                             {[Linkedin, Facebook, Twitter, Instagram].map((Icon, i) => (
-                                <a key={i} href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#2EC4B6] hover:text-white transition-all border border-white/10 hover:border-[#2EC4B6]">
+                                <a key={i} href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#C92F45] hover:text-white transition-all border border-white/10 hover:border-[#C92F45]">
                                     <Icon size={18} />
                                 </a>
                             ))}
@@ -164,22 +164,22 @@ export default function Footer() {
                     <div className="col-span-1">
                         <h4 className="text-white text-[14px] font-bold mb-6">{t('footer', 'sourcing')}</h4>
                         <ul className="space-y-4 text-[13px] opacity-70">
-                            <li><Link href="/how-it-works" className="hover:text-[#2EC4B6] hover:translate-x-1 transition-all inline-block">{t('footer', 'howItWorks')}</Link></li>
-                            <li><Link href="/categories" className="hover:text-[#2EC4B6] hover:translate-x-1 transition-all inline-block">{t('footer', 'browseCategories')}</Link></li>
+                            <li><Link href="/how-it-works" className="hover:text-[#C92F45] hover:translate-x-1 transition-all inline-block">{t('footer', 'howItWorks')}</Link></li>
+                            <li><Link href="/categories" className="hover:text-[#C92F45] hover:translate-x-1 transition-all inline-block">{t('footer', 'browseCategories')}</Link></li>
                             {/* "Register as Supplier" link removed — supplier
                                 onboarding is invite-only and intentionally NOT
                                 exposed in the public footer. */}
-                            <li><Link href="/wholesale" className="hover:text-[#2EC4B6] hover:translate-x-1 transition-all inline-block">{t('footer', 'bulkWholesale')}</Link></li>
-                            <li><Link href="/deals" className="hover:text-[#2EC4B6] hover:translate-x-1 transition-all inline-block">{t('footer', 'dailyDeals')}</Link></li>
+                            <li><Link href="/wholesale" className="hover:text-[#C92F45] hover:translate-x-1 transition-all inline-block">{t('footer', 'bulkWholesale')}</Link></li>
+                            <li><Link href="/deals" className="hover:text-[#C92F45] hover:translate-x-1 transition-all inline-block">{t('footer', 'dailyDeals')}</Link></li>
                         </ul>
                     </div>
 
                     <div className="col-span-1">
                         <h4 className="text-white text-[14px] font-bold mb-6">{t('footer', 'support')}</h4>
                         <ul className="space-y-4 text-[13px] opacity-70">
-                            <li><Link href="/help" className="hover:text-[#2EC4B6] hover:translate-x-1 transition-all inline-block">{t('footer', 'helpCenter')}</Link></li>
-                            <li><Link href="/shipping" className="hover:text-[#2EC4B6] hover:translate-x-1 transition-all inline-block">{t('footer', 'shippingPolicy')}</Link></li>
-                            <li><Link href="/returns" className="hover:text-[#2EC4B6] hover:translate-x-1 transition-all inline-block">{t('footer', 'returnsRefunds')}</Link></li>
+                            <li><Link href="/help" className="hover:text-[#C92F45] hover:translate-x-1 transition-all inline-block">{t('footer', 'helpCenter')}</Link></li>
+                            <li><Link href="/shipping" className="hover:text-[#C92F45] hover:translate-x-1 transition-all inline-block">{t('footer', 'shippingPolicy')}</Link></li>
+                            <li><Link href="/returns" className="hover:text-[#C92F45] hover:translate-x-1 transition-all inline-block">{t('footer', 'returnsRefunds')}</Link></li>
                             {/* "Trade Assurance" link removed — page does not
                                 exist and was producing a 404. Add the route
                                 back here once /app/trade-assurance/page.tsx
@@ -190,21 +190,21 @@ export default function Footer() {
                     <div className="col-span-1">
                         <h4 className="text-white text-[14px] font-bold mb-6">{t('footer', 'aboutUs')}</h4>
                         <ul className="space-y-4 text-[13px] opacity-70">
-                            <li><Link href="/about" className="hover:text-[#2EC4B6] hover:translate-x-1 transition-all inline-block">{t('footer', 'aboutUs')}</Link></li>
+                            <li><Link href="/about" className="hover:text-[#C92F45] hover:translate-x-1 transition-all inline-block">{t('footer', 'aboutUs')}</Link></li>
                             {/* "/news" link removed — no News page exists. */}
-                            <li><Link href="/contact" className="hover:text-[#2EC4B6] hover:translate-x-1 transition-all inline-block">{t('footer', 'contactUs')}</Link></li>
+                            <li><Link href="/contact" className="hover:text-[#C92F45] hover:translate-x-1 transition-all inline-block">{t('footer', 'contactUs')}</Link></li>
                         </ul>
                     </div>
 
                     <div className="col-span-1">
                         <h4 className="text-white text-[14px] font-bold mb-6">{t('footer', 'terms')}</h4>
                         <ul className="space-y-4 text-[13px] opacity-70">
-                            <li><Link href="/terms" className="hover:text-[#2EC4B6] hover:translate-x-1 transition-all inline-block">{t('footer', 'terms')}</Link></li>
+                            <li><Link href="/terms" className="hover:text-[#C92F45] hover:translate-x-1 transition-all inline-block">{t('footer', 'terms')}</Link></li>
                             {/* The actual route folders are
                                 /privacy-policy and /cookie-policy — the
                                 old short-form links produced 404s. */}
-                            <li><Link href="/privacy-policy" className="hover:text-[#2EC4B6] hover:translate-x-1 transition-all inline-block">{t('footer', 'privacy')}</Link></li>
-                            <li><Link href="/cookie-policy" className="hover:text-[#2EC4B6] hover:translate-x-1 transition-all inline-block">{t('footer', 'cookies')}</Link></li>
+                            <li><Link href="/privacy-policy" className="hover:text-[#C92F45] hover:translate-x-1 transition-all inline-block">{t('footer', 'privacy')}</Link></li>
+                            <li><Link href="/cookie-policy" className="hover:text-[#C92F45] hover:translate-x-1 transition-all inline-block">{t('footer', 'cookies')}</Link></li>
                         </ul>
                     </div>
                 </div>

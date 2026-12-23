@@ -240,15 +240,15 @@ export default function Navbar() {
                 and we do NOT mention "verified suppliers" — Atlantis sells
                 the products directly. Supplier signup is invite-only and
                 is intentionally absent from this public bar. */}
-            <div className="hidden lg:flex h-9 items-center justify-between px-8 bg-[#0B1F3A] text-white text-[11px] font-semibold">
+            <div className="hidden lg:flex h-9 items-center justify-between px-8 bg-[#17181C] text-white text-[11px] font-semibold">
                 <div className="flex items-center gap-5">
                     <span className="flex items-center gap-1.5">
-                        <ShieldCheck size={13} className="text-[#2EC4B6]" />
+                        <ShieldCheck size={13} className="text-[#C92F45]" />
                         <span className="text-white/80">Sold &amp; shipped by Atlantis · Escrow-protected payments</span>
                     </span>
                     <span className="text-white/20">·</span>
                     <span className="flex items-center gap-1.5 text-white/70">
-                        <Tag size={12} className="text-[#2EC4B6]" />
+                        <Tag size={12} className="text-[#C92F45]" />
                         EUR-native wholesale pricing
                     </span>
                 </div>
@@ -264,9 +264,9 @@ export default function Navbar() {
                 <div className="h-[68px] flex items-center gap-4 sm:gap-5">
                     {/* Logo */}
                     <Link href="/" className="flex items-center gap-2.5 shrink-0 group">
-                        <img src="/icon.png" alt="Atlantis" className="w-9 h-9 object-contain rounded-lg" />
+                        <img src="/atlantis-logo.svg" alt="Atlantis" className="w-9 h-9 object-contain rounded-lg" />
                         <span className="text-[20px] font-black tracking-tighter uppercase hidden sm:inline">
-                            <span className="text-[#0B1F3A]">ATLAN</span><span className="text-[#2EC4B6]">TIS.</span>
+                            <span className="text-[#17181C]">ATLAN</span><span className="text-[#C92F45]">TIS.</span>
                         </span>
                     </Link>
 
@@ -278,7 +278,7 @@ export default function Navbar() {
                             onClick={handleDeliverClick}
                             className="flex items-start gap-1.5 h-[44px] px-2.5 hover:bg-[#F1F5F9] rounded-lg transition-colors group"
                         >
-                            <MapPin size={16} className="text-[#64748B] mt-0.5 group-hover:text-[#2EC4B6] transition-colors shrink-0" />
+                            <MapPin size={16} className="text-[#64748B] mt-0.5 group-hover:text-[#C92F45] transition-colors shrink-0" />
                             <div className="flex flex-col leading-tight items-start min-w-0">
                                 <span className="text-[10px] text-[#64748B] font-medium whitespace-nowrap">
                                     Deliver to {country.label && <span className="font-bold text-[#0F172A]">{country.flag} {country.label}</span>}
@@ -294,7 +294,7 @@ export default function Navbar() {
                             onClick={handleGps}
                             title="Auto-detect my location"
                             disabled={isGpsLoading}
-                            className="w-[30px] h-[30px] flex items-center justify-center rounded-full border border-[#E5E7EB] hover:border-[#2EC4B6] hover:bg-[#F0FDFA] text-[#64748B] hover:text-[#2EC4B6] transition-all disabled:opacity-50"
+                            className="w-[30px] h-[30px] flex items-center justify-center rounded-full border border-[#E5E7EB] hover:border-[#C92F45] hover:bg-[#FFF5F6] text-[#64748B] hover:text-[#C92F45] transition-all disabled:opacity-50"
                         >
                             {isGpsLoading
                                 ? <Loader2 size={13} className="animate-spin" />
@@ -306,7 +306,7 @@ export default function Navbar() {
                         {savedAddress && (
                             <button
                                 onClick={() => { setIsLocationOpen(!isLocationOpen); setShowQuickEdit(false); }}
-                                className="w-[24px] h-[30px] flex items-center justify-center text-[#94A3B8] hover:text-[#2EC4B6] transition-colors"
+                                className="w-[24px] h-[30px] flex items-center justify-center text-[#94A3B8] hover:text-[#C92F45] transition-colors"
                             >
                                 <ChevronDown size={12} className={cn('transition-transform', isLocationOpen && 'rotate-180')} />
                             </button>
@@ -324,7 +324,7 @@ export default function Navbar() {
                                     {/* Header */}
                                     <div className="px-4 py-3 border-b border-[#E5E7EB] bg-[#F8FAFC]">
                                         <div className="flex items-center gap-2">
-                                            <MapPin size={13} className="text-[#2EC4B6]" />
+                                            <MapPin size={13} className="text-[#C92F45]" />
                                             <span className="text-[11px] font-bold uppercase tracking-wider text-[#64748B]">Delivery Location</span>
                                         </div>
                                         <p className="mt-1 text-[12px] text-[#0F172A] font-semibold truncate">{savedAddress}</p>
@@ -336,10 +336,10 @@ export default function Navbar() {
                                             <button
                                                 onClick={handleGps}
                                                 disabled={isGpsLoading}
-                                                className="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-[#F0FDFA] text-left transition-colors group disabled:opacity-50"
+                                                className="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-[#FFF5F6] text-left transition-colors group disabled:opacity-50"
                                             >
                                                 <span className="w-7 h-7 rounded-full bg-[#CCFBF1] flex items-center justify-center shrink-0">
-                                                    {isGpsLoading ? <Loader2 size={13} className="text-[#2EC4B6] animate-spin" /> : <Navigation size={13} className="text-[#2EC4B6]" />}
+                                                    {isGpsLoading ? <Loader2 size={13} className="text-[#C92F45] animate-spin" /> : <Navigation size={13} className="text-[#C92F45]" />}
                                                 </span>
                                                 <div>
                                                     <p className="text-[12px] font-bold text-[#0F172A]">Use my current location</p>
@@ -384,13 +384,13 @@ export default function Navbar() {
                                                 value={addressInput}
                                                 onChange={(e) => setAddressInput(e.target.value)}
                                                 placeholder="City, Country"
-                                                className="w-full h-10 px-3 text-[13px] border border-[#E5E7EB] rounded-lg outline-none focus:border-[#2EC4B6] focus:ring-2 focus:ring-[#2EC4B6]/20 transition-all"
+                                                className="w-full h-10 px-3 text-[13px] border border-[#E5E7EB] rounded-lg outline-none focus:border-[#C92F45] focus:ring-2 focus:ring-[#C92F45]/20 transition-all"
                                                 onKeyDown={(e) => { if (e.key === 'Enter') handleQuickSave(); if (e.key === 'Escape') setShowQuickEdit(false); }}
                                                 autoFocus
                                             />
                                             <div className="flex gap-2">
                                                 <button onClick={() => setShowQuickEdit(false)} className="flex-1 h-9 text-[12px] font-bold border border-[#E5E7EB] text-[#64748B] rounded-lg hover:border-[#94A3B8] transition-colors">Cancel</button>
-                                                <button onClick={handleQuickSave} disabled={!addressInput.trim()} className="flex-1 h-9 text-[12px] font-black bg-[#2EC4B6] hover:bg-[#0B1F3A] disabled:bg-[#94A3B8] text-white rounded-lg transition-colors disabled:cursor-not-allowed">Save</button>
+                                                <button onClick={handleQuickSave} disabled={!addressInput.trim()} className="flex-1 h-9 text-[12px] font-black bg-[#C92F45] hover:bg-[#17181C] disabled:bg-[#94A3B8] text-white rounded-lg transition-colors disabled:cursor-not-allowed">Save</button>
                                             </div>
                                         </div>
                                     )}
@@ -401,7 +401,7 @@ export default function Navbar() {
 
                     {/* Search Bar — Amazon style with category dropdown */}
                     <form onSubmit={handleSearch} className="flex-1 max-w-[760px] mx-auto">
-                        <div className="flex items-center w-full h-[44px] rounded-lg overflow-hidden border-2 border-[#E5E7EB] focus-within:border-[#2EC4B6] hover:border-[#2EC4B6]/60 transition-colors bg-white">
+                        <div className="flex items-center w-full h-[44px] rounded-lg overflow-hidden border-2 border-[#E5E7EB] focus-within:border-[#C92F45] hover:border-[#C92F45]/60 transition-colors bg-white">
                             <div
                                 className="relative h-full flex items-center"
                                 onMouseEnter={() => setIsCatMenuOpen(true)}
@@ -431,14 +431,14 @@ export default function Navbar() {
                                                         href={`/categories?category=${encodeURIComponent(cat.q)}`}
                                                         className="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-[#F8FAFC] group transition-colors no-underline"
                                                     >
-                                                        <span className="text-[13px] font-semibold text-[#475569] group-hover:text-[#2EC4B6]">{cat.name}</span>
-                                                        <ChevronRight size={12} className="opacity-0 group-hover:opacity-100 text-[#2EC4B6] transition-all" />
+                                                        <span className="text-[13px] font-semibold text-[#475569] group-hover:text-[#C92F45]">{cat.name}</span>
+                                                        <ChevronRight size={12} className="opacity-0 group-hover:opacity-100 text-[#C92F45] transition-all" />
                                                     </Link>
                                                 ))}
                                                 <div className="pt-1.5 mt-1.5 border-t border-[#E5E7EB]">
                                                     <Link
                                                         href="/categories"
-                                                        className="flex items-center justify-center gap-2 w-full py-2 bg-[#0B1F3A] text-white rounded-lg text-[12px] font-bold hover:bg-[#2EC4B6] transition-colors no-underline"
+                                                        className="flex items-center justify-center gap-2 w-full py-2 bg-[#17181C] text-white rounded-lg text-[12px] font-bold hover:bg-[#C92F45] transition-colors no-underline"
                                                     >
                                                         Browse all <ArrowRight size={12} />
                                                     </Link>
@@ -458,7 +458,7 @@ export default function Navbar() {
                             />
                             <button
                                 type="submit"
-                                className="h-full px-5 bg-[#2EC4B6] hover:bg-[#0B1F3A] text-white flex items-center justify-center transition-colors"
+                                className="h-full px-5 bg-[#C92F45] hover:bg-[#17181C] text-white flex items-center justify-center transition-colors"
                                 aria-label="Search"
                             >
                                 <Search size={18} />
@@ -493,14 +493,14 @@ export default function Navbar() {
                                                     onClick={() => { setLocale(l.code as any); setIsLangOpen(false); }}
                                                     className={cn(
                                                         'w-full flex items-center justify-between px-3 py-2 text-[12px] font-semibold rounded-lg transition-colors',
-                                                        locale === l.code ? 'bg-[#2EC4B6]/10 text-[#2EC4B6]' : 'text-[#475569] hover:bg-[#F8FAFC]'
+                                                        locale === l.code ? 'bg-[#C92F45]/10 text-[#C92F45]' : 'text-[#475569] hover:bg-[#F8FAFC]'
                                                     )}
                                                 >
                                                     <span className="flex items-center gap-2">
                                                         <span>{l.flag}</span>
                                                         {l.name}
                                                     </span>
-                                                    {locale === l.code && <div className="w-1.5 h-1.5 rounded-full bg-[#2EC4B6]" />}
+                                                    {locale === l.code && <div className="w-1.5 h-1.5 rounded-full bg-[#C92F45]" />}
                                                 </button>
                                             ))}
                                         </div>
@@ -533,7 +533,7 @@ export default function Navbar() {
                                                     onClick={() => { setCurrency(c.code); setIsCurrOpen(false); }}
                                                     className={cn(
                                                         'w-full flex items-center justify-between px-3 py-2 text-[12px] font-semibold rounded-lg transition-colors',
-                                                        currency === c.code ? 'bg-[#2EC4B6]/10 text-[#2EC4B6]' : 'text-[#475569] hover:bg-[#F8FAFC]'
+                                                        currency === c.code ? 'bg-[#C92F45]/10 text-[#C92F45]' : 'text-[#475569] hover:bg-[#F8FAFC]'
                                                     )}
                                                 >
                                                     <div className="flex flex-col items-start leading-tight">
@@ -620,18 +620,18 @@ export default function Navbar() {
 
                                                     return (
                                                         <>
-                                                            <Link href={dashboardLink} className="flex items-center gap-3 px-4 py-2.5 rounded-xl hover:bg-[#F8FAFC] text-[13px] font-bold text-[#475569] hover:text-[#2EC4B6] transition-colors no-underline">
+                                                            <Link href={dashboardLink} className="flex items-center gap-3 px-4 py-2.5 rounded-xl hover:bg-[#F8FAFC] text-[13px] font-bold text-[#475569] hover:text-[#C92F45] transition-colors no-underline">
                                                                 <Monitor size={16} /> {isAdmin ? 'Admin Dashboard' : 'My Dashboard'}
                                                             </Link>
                                                             {!isAdmin && !isSupplier && (
-                                                                <Link href="/dashboard/customer/orders" className="flex items-center gap-3 px-4 py-2.5 rounded-xl hover:bg-[#F8FAFC] text-[13px] font-bold text-[#475569] hover:text-[#2EC4B6] transition-colors no-underline">
+                                                                <Link href="/dashboard/customer/orders" className="flex items-center gap-3 px-4 py-2.5 rounded-xl hover:bg-[#F8FAFC] text-[13px] font-bold text-[#475569] hover:text-[#C92F45] transition-colors no-underline">
                                                                     <Package size={16} /> Orders & Tracking
                                                                 </Link>
                                                             )}
-                                                            <Link href="/saved" className="flex items-center gap-3 px-4 py-2.5 rounded-xl hover:bg-[#F8FAFC] text-[13px] font-bold text-[#475569] hover:text-[#2EC4B6] transition-colors no-underline">
+                                                            <Link href="/saved" className="flex items-center gap-3 px-4 py-2.5 rounded-xl hover:bg-[#F8FAFC] text-[13px] font-bold text-[#475569] hover:text-[#C92F45] transition-colors no-underline">
                                                                 <Heart size={16} /> Saved Items
                                                             </Link>
-                                                            <Link href={settingsLink} className="flex items-center gap-3 px-4 py-2.5 rounded-xl hover:bg-[#F8FAFC] text-[13px] font-bold text-[#475569] hover:text-[#2EC4B6] transition-colors no-underline">
+                                                            <Link href={settingsLink} className="flex items-center gap-3 px-4 py-2.5 rounded-xl hover:bg-[#F8FAFC] text-[13px] font-bold text-[#475569] hover:text-[#C92F45] transition-colors no-underline">
                                                                 <Settings size={16} /> Settings
                                                             </Link>
                                                         </>
@@ -659,7 +659,7 @@ export default function Navbar() {
                             <div className="relative">
                                 <ShoppingCart size={22} className="text-[#0F172A]" />
                                 {items.length > 0 && (
-                                    <span className="absolute -top-1.5 -right-2 min-w-[18px] h-[18px] px-1 bg-[#2EC4B6] text-white text-[10px] font-black rounded-full flex items-center justify-center border-2 border-white shadow-sm">
+                                    <span className="absolute -top-1.5 -right-2 min-w-[18px] h-[18px] px-1 bg-[#C92F45] text-white text-[10px] font-black rounded-full flex items-center justify-center border-2 border-white shadow-sm">
                                         {items.length > 99 ? '99+' : items.length}
                                     </span>
                                 )}
@@ -674,7 +674,7 @@ export default function Navbar() {
             <div className="hidden md:block bg-[#F8FAFC] border-t border-[#E5E7EB]">
                 <div className="px-4 sm:px-6 lg:px-8 max-w-[1600px] mx-auto">
                     <nav className="h-10 flex items-center gap-1 overflow-x-auto scrollbar-hide">
-                        <Link href="/categories" className="flex items-center gap-1.5 px-3 h-full text-[12px] font-bold text-[#0F172A] hover:text-[#2EC4B6] whitespace-nowrap transition-colors">
+                        <Link href="/categories" className="flex items-center gap-1.5 px-3 h-full text-[12px] font-bold text-[#0F172A] hover:text-[#C92F45] whitespace-nowrap transition-colors">
                             <Menu size={13} /> All Categories
                         </Link>
                         <span className="w-px h-4 bg-[#E5E7EB]" />
@@ -682,19 +682,19 @@ export default function Navbar() {
                             <Link
                                 key={cat.q}
                                 href={`/categories?category=${encodeURIComponent(cat.q)}`}
-                                className="px-3 h-full flex items-center text-[12px] font-semibold text-[#475569] hover:text-[#2EC4B6] whitespace-nowrap transition-colors"
+                                className="px-3 h-full flex items-center text-[12px] font-semibold text-[#475569] hover:text-[#C92F45] whitespace-nowrap transition-colors"
                             >
                                 {cat.name}
                             </Link>
                         ))}
                         <span className="w-px h-4 bg-[#E5E7EB]" />
-                        <Link href="/categories?sort=deals" className="px-3 h-full flex items-center text-[12px] font-bold text-[#EF4444] hover:text-[#0B1F3A] whitespace-nowrap transition-colors">
+                        <Link href="/categories?sort=deals" className="px-3 h-full flex items-center text-[12px] font-bold text-[#EF4444] hover:text-[#17181C] whitespace-nowrap transition-colors">
                             🔥 Today's Deals
                         </Link>
-                        <Link href="/sponsored-highlights" className="px-3 h-full flex items-center text-[12px] font-semibold text-[#475569] hover:text-[#2EC4B6] whitespace-nowrap transition-colors">
+                        <Link href="/sponsored-highlights" className="px-3 h-full flex items-center text-[12px] font-semibold text-[#475569] hover:text-[#C92F45] whitespace-nowrap transition-colors">
                             Sponsored
                         </Link>
-                        <Link href="/help" className="px-3 h-full flex items-center text-[12px] font-semibold text-[#475569] hover:text-[#2EC4B6] whitespace-nowrap transition-colors ml-auto">
+                        <Link href="/help" className="px-3 h-full flex items-center text-[12px] font-semibold text-[#475569] hover:text-[#C92F45] whitespace-nowrap transition-colors ml-auto">
                             <HelpCircle size={13} className="inline mr-1" /> Help
                         </Link>
                     </nav>
